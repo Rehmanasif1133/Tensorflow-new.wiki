@@ -1,3 +1,5 @@
+* 1. 1. 
+***
 _** TensorFlow**_ 
                  is an open-source machine learning framework developed by the Google Brain Team. It is designed to facilitate the creation, training, and deployment of machine learning models, ranging from simple linear regression to complex neural networks. The TensorFlow repository on GitHub serves as the main hub for the framework's development, distribution, and community contributions.
 _** TensorFlow**_ 
@@ -11,3 +13,4 @@ _** TensorFlow can be installed via pip using**_:
 
                                           pip install tensorflow
 
+[gn.docx](https://github.com/user-attachments/files/17818816/gn.docx)
